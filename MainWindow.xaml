@@ -5,8 +5,35 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:prakt10_v5"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Менеджер резервного копирования" Height="450" Width="800">
     <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="450"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
 
+        <ListView Name="FilesList" Grid.Column="0">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border Name="CardBorder" CornerRadius="3" Margin="10 0 0 0">
+                        <StackPanel>
+                            <TextBlock Text="{Binding Name}" FontSize="16" FontWeight="Bold"/>
+                            <TextBlock Text="{Binding Size}" FontSize="16"/>
+                            <TextBlock Text="{Binding Create_date}" FontSize="16"/>
+                        </StackPanel>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <StackPanel Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0 30 0 0" >
+            <Label Content="Введите название файла"/>
+            <TextBox/>
+
+            <Button Content="Cоздать резервное копирование" VerticalAlignment="Bottom"/>
+        </StackPanel>
     </Grid>
 </Window>

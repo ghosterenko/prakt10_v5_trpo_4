@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "2OZkpGA8jJo=",
+  "dgSpecHash": "30zQvAX2OvE=",
   "success": true,
   "projectFilePath": "C:\\Users\\st310-05\\Desktop\\prakt10_v5\\prakt10_v5.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\st310-05\\.nuget\\packages\\materialdesigncolors\\5.4.0\\materialdesigncolors.5.4.0.nupkg.sha512",
+    "C:\\Users\\st310-05\\.nuget\\packages\\materialdesignthemes\\5.4.0\\materialdesignthemes.5.4.0.nupkg.sha512",
+    "C:\\Users\\st310-05\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.142\\microsoft.xaml.behaviors.wpf.1.1.142.nupkg.sha512"
+  ],
   "logs": []
 }
